@@ -15,6 +15,7 @@ const TENANT_SCOPED_PREFIXES = [
   '/workspace/projects',
   '/workspace/rubrics',
   '/workspace/reviews/blinded',
+  '/career',
 ] as const
 
 function isTenantScopedPath(pathname: string): boolean {
