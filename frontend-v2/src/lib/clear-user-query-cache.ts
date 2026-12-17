@@ -20,6 +20,7 @@ const USER_SCOPED_PREFIXES = [
   'notifications',
   'dashboard',
   'wallet',
+  'career',
   SCHOLARSHIP_QUERY_ROOT,
 ];
 
