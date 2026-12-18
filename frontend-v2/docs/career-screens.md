@@ -1,6 +1,8 @@
 # Career screens (frontend-v2)
 
-Every career route renders `CareerScreen` with a per-feature config.
+Most career routes render `CareerScreen` with a per-feature config. Specialized
+workflows such as resume generation and credential export use typed custom
+components for previews and delivery.
 
 ## Dependencies
 The screens call a career API that is not part of this repository:
